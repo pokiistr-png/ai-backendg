@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: white;
+}
+
+.app {
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #7df9ff;
+}
+
+.tagline {
+  text-align: center;
+  opacity: 0.8;
+}
+
+select, textarea, button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  font-size: 15px;
+}
+
+textarea {
+  background: rgba(255,255,255,0.08);
+  color: white;
+textarea {
+  resize: none;
+  overflow: hidden;
+}
+}
+
+select {
+  background: rgba(255,255,255,0.12);
+  color: white;
+}
+
+button {
+  background: #7df9ff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.result button {
+  margin-top: 8px;
+  background: #25De66;
+  color: white;
+} 
+.fiik-logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.fiik-logo {
+  width: 70px;
+  height: auto;
+}

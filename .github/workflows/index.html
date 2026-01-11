@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Promptly AI Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body
+
+
+
+
+
+<div class="app">
+  <h1>FIIK AI✨  <h1>
+  <p class="tagline">AI Prompt & Smart Reply Helper</p>
+
+
+
+
+<select id="type">
+  <option value="customer">Balas Chat Customer</option>
+  <option value="followup">Follow Up Jualan</option>
+  <option value="closing">Closing Penjualan</option>
+  <option value="negosiasi">Negosiasi Harga</option>
+
+  <option value="gebetan">Balas Chat Gebetan</option>
+  <option value="marah">Balas Chat Marah</option>
+
+  <option value="caption">Caption Konten</option>
+  <option value="hook">Hook Konten (Kalimat Awal)</option>
+
+  <option value="bio">Bio / Deskripsi Diri</option>
+  <option value="perbaiki">Perbaiki & Rapikan Kalimat</option>
+</select>
+
+  <textarea id="input" placeholder="Tempel pesan / jelaskan kebutuhan kamu..."></textarea>
+
+  <button onclick="generate()">Jawaban </button>
+
+  <div class="result">
+    <textarea id="output" readonly placeholder="Hasil prompt akan muncul di sini..."></textarea>
+    <button onclick="copy()">📋 Copy</button>
+    <button onclick="openAI()">🤖 ChatGPT</button>
+    <button onclick="openWA()">💬 WhatsApp</button>
+  </div>
+</div>
+<!-- LOGO FIIK AI -->
+
+<div class="fiik-logo-wrapper">
+  <img src="logo-fiik.png" alt="FIIK AI Logo" class="fiik-logo">
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
